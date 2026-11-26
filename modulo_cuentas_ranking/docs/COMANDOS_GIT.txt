@@ -1,0 +1,20 @@
+Ejecutar en la carpeta del repositorio (donde está la carpeta modulo_cuentas_ranking).
+Un commit por pieza del módulo:
+
+git add modulo_cuentas_ranking/pom.xml modulo_cuentas_ranking/sql modulo_cuentas_ranking/src/main/resources
+git commit -m "Agregar script SQL de cuentas y ranking, pom y configuración de conexión"
+git add modulo_cuentas_ranking/src/main/java/com/monsterdays/conexion modulo_cuentas_ranking/src/main/java/com/monsterdays/seguridad modulo_cuentas_ranking/src/main/java/com/monsterdays/modelo
+git commit -m "Agregar conexión, hash de contraseñas (PBKDF2) y modelos con validaciones"
+git add modulo_cuentas_ranking/src/main/java/com/monsterdays/dao
+git commit -m "Agregar DAO de jugadores (login) y de puntajes (ranking)"
+git add modulo_cuentas_ranking/src/main/java/com/monsterdays/servlet modulo_cuentas_ranking/src/main/java/com/monsterdays/filtro
+git commit -m "Agregar servlets de registro, login, ranking, puntaje y perfil, y filtro de sesión"
+git add modulo_cuentas_ranking/src/main/webapp
+git commit -m "Agregar vistas JSP, estilos y web.xml del módulo"
+git add modulo_cuentas_ranking/src/test
+git commit -m "Agregar pruebas unitarias de ClaveSegura y del modelo"
+git add modulo_cuentas_ranking/README.md modulo_cuentas_ranking/docs ENLACE_REPOSITORIO.txt
+git commit -m "Agregar README, estándar, pruebas, lista de chequeo y enlace del repositorio (AA3-EV01)"
+git push origin main
+
+Nota: el .gitignore ya excluye target/, *.class y out/. No suba la clave real de MySQL.

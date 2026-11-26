@@ -8,3 +8,5 @@ fuentes.txt
 # Driver JDBC (se descarga aparte)
 modulo_jugadores/lib/*.jar
 target/
+# Configuracion local de la base de datos
+modulo_cuentas_ranking/src/main/resources/db.properties

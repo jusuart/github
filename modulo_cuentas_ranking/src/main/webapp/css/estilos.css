@@ -1,0 +1,26 @@
+/* monster_days - estilos del módulo de cuentas y ranking */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: #1b1410; color: #f1e6d0; }
+a { color: #e8b04a; }
+.encabezado { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: .5rem; padding: .75rem 1rem; background: #2e1f14; border-bottom: 3px solid #8c5a2b; }
+.encabezado h1 { margin: 0; font-size: 1.4rem; }
+.encabezado nav { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+form.salir { margin: 0; }
+form.salir button { margin: 0; padding: .3rem .7rem; }
+main { max-width: 760px; margin: 1.5rem auto; padding: 0 1rem; }
+label { display: block; margin-top: .8rem; }
+input, select { width: 100%; padding: .5rem; margin-top: .25rem; border: 1px solid #8c5a2b;
+  border-radius: 4px; background: #f6ecd8; color: #2a1a0c; font-size: 1rem; }
+button { margin-top: 1rem; padding: .55rem 1.2rem; border: 0; border-radius: 4px;
+  background: #b5651d; color: #fff; font-size: 1rem; cursor: pointer; }
+button:hover, button:focus { background: #d07a2a; }
+.filtros { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .5rem; align-items: end; }
+.filtros label { margin-top: 0; }
+table { width: 100%; margin-top: 1rem; border-collapse: collapse; }
+th, td { padding: .5rem; border-bottom: 1px solid #5a3b22; text-align: left; }
+th { background: #2e1f14; }
+.aviso { padding: .6rem .8rem; border-radius: 4px; background: #3a2a1c; }
+.aviso.ok { background: #1f3d24; border-left: 4px solid #4caf50; }
+.aviso.error { background: #4a1f1f; border-left: 4px solid #e53935; }
+.pie { margin-top: 2rem; padding: 1rem; text-align: center; font-size: .85rem; color: #b8a58a; }
